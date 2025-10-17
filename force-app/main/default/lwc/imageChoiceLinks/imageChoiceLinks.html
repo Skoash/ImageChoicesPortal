@@ -1,0 +1,17 @@
+<template>
+    <div class="image-grid">
+        <!-- Column 1: Four stacked images -->
+        <div class="column-one">
+            <template for:each={leftImages} for:item="img">
+                <div key={img.url} class="image-tile">
+                    <img src={img.src} alt={img.alt} class="clickable" data-url={img.url} onclick={handleClick} />
+                </div>
+            </template>
+        </div>
+
+        <!-- Column 2: One large image -->
+        <div class="column-two">
+            <img src={rightImage.src} alt={rightImage.alt} class="clickable large" data-url={rightImage.url} onclick={handleClick} />
+        </div>
+    </div>
+</template>

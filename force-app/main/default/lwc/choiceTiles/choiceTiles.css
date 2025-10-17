@@ -1,0 +1,187 @@
+/* === Introduction Section === */
+.intro-section {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 1rem;
+}
+
+.intro-heading {
+    font-size: 2.75rem;
+    font-weight: bold;
+    color: #003300; /* Salesforce dark blue */
+    margin-bottom: 0.5rem;
+}
+
+.intro-text {
+    font-size: 1.75rem;
+    color: #4a4a4a;
+    margin-bottom: 0.5rem;
+}
+
+.intro-list {
+    list-style: disc;
+    margin: 0 auto;
+    padding-left: 1.5rem;
+    max-width: 600px;
+    text-align: left;
+    color: #4a4a4a;
+    font-size: 0.95rem;
+}
+
+/* === Tile Container === */
+.tile-container {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+/* === Tile Styling === */
+.tile {
+    width: 360px;           /* increased width */
+    min-height: 380px;      /* increased height */
+    padding: 1.25rem;       /* more space inside */
+    border-radius: 12px;
+    text-align: center;
+    cursor: pointer;
+    background: rgba(255,255,255,0.9);
+    border: 2px solid #96C460;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.tile:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    border-color: #3F6C34;
+}
+
+.tile img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 0.75rem;
+}
+
+.tile-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 0.25rem;
+    color: #003300;
+}
+
+.tile-subtext {
+    font-size: 1.1rem;
+    color: #3F6C34;
+    margin-top: 0.25rem;
+}
+
+
+/* External link icon */
+.external-icon {
+    fill: #0176d3; /* Salesforce blue */
+    margin-left: 0.25rem;
+    vertical-align: middle;
+}
+
+/* === Modal Styling === */
+.slds-modal__container {
+    max-width: 30rem;
+}
+
+.slds-modal {
+    display: block;
+    position: fixed;
+    z-index: 10000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.slds-modal__container {
+    margin: auto;
+    margin-top: 10%;
+    background: #fff;
+    border-radius: 8px;
+    width: 400px;
+}
+
+.slds-backdrop_open {
+    background: rgba(0, 0, 0, 0.4);
+}
+/* Backdrop handled by SLDS utility */
+.custom-modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    width: 450px;
+    max-width: 90%;
+    border: 4px solid #96C460;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+    z-index: 1050;
+    padding: 20px;
+    animation: fadeIn 0.3s ease-out;
+}
+
+.modal-header {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #003300;
+    margin-bottom: 10px;
+}
+
+.modal-body {
+    font-size: 1rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.cancel-btn {
+    background-color: #f3f3f3;
+    border: 1px solid #dcdcdc;
+    color: red;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.confirm-btn {
+    background-color: #f3f3f3;
+    border: 1px solid #dcdcdc;
+    color: green;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.confirm-btn:hover {
+    background-color: #96C460;
+}
+
+.cancel-btn:hover {
+    background-color: #96C460;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -45%);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
